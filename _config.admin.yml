@@ -1,0 +1,4 @@
+admin:
+  username: XX
+  password_hash: $2b$10$tvtM.7BGzq2tn5Hgj0/eYOZgZE1WVOqaPAq95sq6uiRt6UJpv4BZe
+  secret: abc123456
